@@ -24,10 +24,3 @@ Tools & Technologies
 - MySQL
 - GitHub
 
-Project Features
-
-1. User Registration
-2. User Login
-3. Event Creation
-4. Event Registration
-5. Event Management
